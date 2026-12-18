@@ -107,12 +107,11 @@ This project separates the web pages from the data/ML routers and loads predicti
 
 **Krishna Agrawal** · [Flask-based Decision Intelligence Platform](https://github.com/krishna-ai-cpp/Decision-Intelligence-Platform) · [Portfolio](https://github.com/krishna-ai-cpp)
 
+## Preview
 
-## 📸 Preview
+<p>
+  <img src="docs/preview/preview.png" width="49%" alt="IBDE — Upload a CSV file">
+  <img src="docs/preview/demo.gif" width="49%" alt="IBDE — Explore visualizations">
+</p>
 
-_Screenshots and demo GIFs coming soon — as the project grows, visuals will be added here._
-
-<!--
-To add a preview: drop images into docs/preview/ and uncomment:
-![Preview](docs/preview/preview.png)
--->
+<!-- Replace docs/preview/preview.png with a screenshot and docs/preview/demo.gif with a demo GIF. Keep these filenames to update the preview automatically. -->
