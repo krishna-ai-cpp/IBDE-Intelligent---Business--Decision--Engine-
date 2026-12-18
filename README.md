@@ -1,5 +1,8 @@
 # IBDE · Intelligent Business Decision Engine
 
+<p align="center"><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></p>
+
+
 **A FastAPI project for exploring tabular data, selecting an ML workflow, and inspecting its results.**
 
 IBDE connects CSV upload, preprocessing, regression/classification/clustering experiments, visualizations, and model-artifact checks. A Jinja2 dashboard sits alongside the API so the workflow can be explored through either a browser or Swagger documentation.
