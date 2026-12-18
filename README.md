@@ -106,3 +106,13 @@ This project separates the web pages from the data/ML routers and loads predicti
 ---
 
 **Krishna Agrawal** · [Flask-based Decision Intelligence Platform](https://github.com/krishna-ai-cpp/Decision-Intelligence-Platform) · [Portfolio](https://github.com/krishna-ai-cpp)
+
+
+## 📸 Preview
+
+_Screenshots and demo GIFs coming soon — as the project grows, visuals will be added here._
+
+<!--
+To add a preview: drop images into docs/preview/ and uncomment:
+![Preview](docs/preview/preview.png)
+-->
